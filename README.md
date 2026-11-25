@@ -29,7 +29,7 @@
 
 <div align="center">
 
-# 🌈 WELCOME TO MY DIGITAL UNIVERSE
+# WELCOME TO MY DIGITAL UNIVERSE
 
 ### Where Artificial Intelligence meets human creativity.
 
@@ -37,7 +37,7 @@
 
 </div>
 
-## 🧬 01. THE HUMAN BEHIND THE CODE
+##  01. THE HUMAN BEHIND THE CODE
 
 <table>
 <tr>
@@ -53,12 +53,12 @@ My journey is driven by curiosity, experimentation and a passion for building te
 
 **My personality in a nutshell:**
 
-- 🤖 AI & Machine Learning enthusiast
-- 🧠 LLMs, RAG and multi-agent systems
-- 🔬 Explainable AI researcher
-- 💻 Software and application developer
-- 📸 Photographer and videographer
-- 🏔️ Travel and technology storyteller
+-  AI & Machine Learning enthusiast
+-  LLMs, RAG and multi-agent systems
+-  Explainable AI researcher
+-  Software and application developer
+-  Photographer and videographer
+-  Travel and technology storyteller
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -73,15 +73,15 @@ My journey is driven by curiosity, experimentation and a passion for building te
 </tr>
 </table>
 
-> 💡 **My philosophy:** Think beyond the ordinary. Build beyond the expected. Never stop exploring.
+>  **My philosophy:** Think beyond the ordinary. Build beyond the expected. Never stop exploring.
 
 ---
 
-## ⚡ 02. MY DIGITAL IDENTITY
+##⚡ 02. MY DIGITAL IDENTITY
 
 <div align="center">
 
-| 🔮 AREA | 🚀 MY FOCUS |
+|  AREA |  MY FOCUS |
 |:---:|:---|
 | 🤖 AI / ML | Intelligent systems and predictive models |
 | 🧠 Generative AI | LLMs, RAG and fine-tuning |
@@ -94,7 +94,7 @@ My journey is driven by curiosity, experimentation and a passion for building te
 
 ---
 
-## 💼 03. PROFESSIONAL JOURNEY
+##  03. PROFESSIONAL JOURNEY
 
 <div align="center">
 
@@ -111,7 +111,7 @@ My journey is driven by curiosity, experimentation and a passion for building te
 
 ---
 
-## 🚀 04. MY CREATIVE ENGINEERING LAB
+##  04. MY CREATIVE ENGINEERING LAB
 
 <div align="center">
 
@@ -129,7 +129,7 @@ My journey is driven by curiosity, experimentation and a passion for building te
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=researchflow-ai&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 🤖 ResearchFlow AI
+###  ResearchFlow AI
 
 <sub><b>01 / MULTI-AGENT INTELLIGENCE</b></sub>
 
@@ -155,7 +155,7 @@ An intelligent research and reporting system powered by specialized AI agents.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=XAI_Project&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 🩻 Explainable AI
+###  Explainable AI
 
 <sub><b>02 / DEEP LEARNING RESEARCH</b></sub>
 
@@ -180,7 +180,7 @@ Pneumonia detection in chest X-rays with explainable deep learning.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=lolabmart-ecommerce&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 🛒 Lolab Mart
+###  Lolab Mart
 
 <sub><b>03 / FULL-STACK DEVELOPMENT</b></sub>
 
@@ -198,7 +198,7 @@ A full-stack e-commerce marketplace inspired by Lolab Valley, Kashmir.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=devflow-project-management&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 📋 DevFlow
+###  DevFlow
 
 <sub><b>04 / SOFTWARE ENGINEERING</b></sub>
 
@@ -219,7 +219,7 @@ A full-stack project management application.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=customer-churn-prediction-ml&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 📉 Customer Churn Prediction
+###  Customer Churn Prediction
 
 <sub><b>05 / PREDICTIVE ANALYTICS</b></sub>
 
@@ -237,7 +237,7 @@ Machine learning model for predicting customer churn.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Xhkbasharat&repo=Face-Recognition-System&theme=radical&hide_border=true" width="100%"/>
 </a>
 
-### 👁️ Face Recognition
+###  Face Recognition
 
 <sub><b>06 / COMPUTER VISION</b></sub>
 
@@ -252,7 +252,7 @@ Face recognition application using image processing.
 </tr>
 </table>
 
-### 🌟 More experiments
+###  More experiments
 
 | Project | Technology |
 |---|---|
@@ -270,17 +270,17 @@ Face recognition application using image processing.
 
 ---
 
-## 🎨 05. MY TECHNOLOGY PALETTE
+##  05. MY TECHNOLOGY PALETTE
 
 <div align="center">
 
-### 💻 Programming Languages
+###  Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark"/>
 
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
 
-### 🧠 AI & MACHINE LEARNING
+###  AI & MACHINE LEARNING
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark"/>
 
@@ -288,7 +288,7 @@ Face recognition application using image processing.
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/JAX-5E81F4?style=for-the-badge"/>
 
-### 🤖 GENERATIVE AI & LLMs
+###  GENERATIVE AI & LLMs
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain"/>
 <img src="https://img.shields.io/badge/LangGraph-8B5CF6?style=for-the-badge"/>
@@ -297,15 +297,15 @@ Face recognition application using image processing.
 <img src="https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SGLang-7C3AED?style=for-the-badge"/>
 
-### 🌐 WEB DEVELOPMENT
+###  WEB DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=react,flask,fastapi&theme=dark"/>
 
-### 🗄️ DATABASES
+###  DATABASES
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark"/>
 
-### ☁️ CLOUD & DEVOPS
+###  CLOUD & DEVOPS
 
 <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,linux,nginx,git,github,vscode&theme=dark"/>
 
@@ -313,7 +313,7 @@ Face recognition application using image processing.
 
 ---
 
-## 🎓 06. EDUCATION & KNOWLEDGE
+##  06. EDUCATION & KNOWLEDGE
 
 <div align="center">
 
@@ -329,7 +329,7 @@ Face recognition application using image processing.
 
 ---
 
-## 🏅 07. CERTIFICATIONS & ACHIEVEMENTS
+##🏅 07. CERTIFICATIONS & ACHIEVEMENTS
 
 ### 📜 Professional Learning
 
@@ -352,7 +352,7 @@ Face recognition application using image processing.
 
 <img src="https://img.shields.io/badge/3RD_PLACE-YUVA_UTSAV_2023-F59E0B?style=for-the-badge"/>
 
-### 📸 Photography Competition
+###  Photography Competition
 
 **State Level Yuva Utsav — NYKS J&K-Ladakh, 2023**
 
@@ -360,7 +360,7 @@ Face recognition application using image processing.
 
 ---
 
-## 🔬 08. RESEARCH & INNOVATION
+##  08. RESEARCH & INNOVATION
 
 <div align="center">
 
@@ -381,7 +381,7 @@ Face recognition application using image processing.
 
 ---
 
-## 🌍 09. BEYOND CODE — THE CREATIVE SIDE
+##  09. BEYOND CODE — THE CREATIVE SIDE
 
 <div align="center">
 
@@ -407,7 +407,7 @@ I love exploring beautiful destinations, capturing landscapes, documenting trave
 
 ---
 
-## 📊 10. GITHUB COMMAND CENTER
+##  10. GITHUB COMMAND CENTER
 
 <div align="center">
 
@@ -427,7 +427,7 @@ I love exploring beautiful destinations, capturing landscapes, documenting trave
 
 ---
 
-## 🐍 11. CONTRIBUTION UNIVERSE
+##  11. CONTRIBUTION UNIVERSE
 
 <div align="center">
 
@@ -437,7 +437,7 @@ I love exploring beautiful destinations, capturing landscapes, documenting trave
 
 ---
 
-## 🤝 12. LET'S CONNECT & CREATE
+##  12. LET'S CONNECT & CREATE
 
 <div align="center">
 
